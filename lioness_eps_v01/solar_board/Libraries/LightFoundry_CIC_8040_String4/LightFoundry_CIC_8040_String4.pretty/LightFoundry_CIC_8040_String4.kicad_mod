@@ -1,0 +1,133 @@
+(footprint "LightFoundry_CIC_8040_String4"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Light Foundry 8040 E30 GaAs CIC, welded string of 4 cells in series with end busbars. Origin = string center. Cell gap 0.9 mm (pitch 40.9 mm) and busbar dimensions ESTIMATED from product photo (+/-1 mm) - verify against datasheet / delivered string before fabrication. Pad 2 = top busbar (front tabs + bypass diode of top cell, negative). Pad 1 = bottom busbar (welded to back of bottom cell, positive).")
+	(tags "solar cell CIC GaAs 3J 8040 Light Foundry welded string busbar")
+	(attr smd)
+	(property "Reference" "SC**"
+		(at -36 -88.05 0)
+		(layer "F.SilkS")
+		(effects (font (size 1.5 1.5) (thickness 0.2)))
+	)
+	(property "Value" "LightFoundry_CIC_8040_x4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects (font (size 2 2) (thickness 0.3)))
+	)
+	(property "Footprint" "LightFoundry_CIC_8040_String4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Datasheet" "https://lightfoundry.ee/pages/documentation-center"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Description" "4x 8040 GaAs CIC welded string with integrated bypass diodes, busbar terminated"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+
+	(fp_poly
+		(pts (xy -40 -41.35) (xy -40 -68.35) (xy -27 -81.35) (xy 27 -81.35) (xy 40 -68.35) (xy 40 -41.35))
+		(stroke (width 0.15) (type solid))
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts (xy -40 -0.45) (xy -40 -27.45) (xy -27 -40.45) (xy 27 -40.45) (xy 40 -27.45) (xy 40 -0.45))
+		(stroke (width 0.15) (type solid))
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts (xy -40 40.45) (xy -40 13.45) (xy -27 0.45) (xy 27 0.45) (xy 40 13.45) (xy 40 40.45))
+		(stroke (width 0.15) (type solid))
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts (xy -40 81.35) (xy -40 54.35) (xy -27 41.35) (xy 27 41.35) (xy 40 54.35) (xy 40 81.35))
+		(stroke (width 0.15) (type solid))
+		(fill none)
+		(layer "F.Fab")
+	)
+
+	(fp_poly (pts (xy 27 -81.35) (xy 40 -68.35) (xy 40 -81.35)) (stroke (width 0.1) (type dash)) (fill none) (layer "F.Fab"))
+	(fp_poly (pts (xy 27 -40.45) (xy 40 -27.45) (xy 40 -40.45)) (stroke (width 0.1) (type dash)) (fill none) (layer "F.Fab"))
+	(fp_poly (pts (xy 27 0.45) (xy 40 13.45) (xy 40 0.45)) (stroke (width 0.1) (type dash)) (fill none) (layer "F.Fab"))
+	(fp_poly (pts (xy 27 41.35) (xy 40 54.35) (xy 40 41.35)) (stroke (width 0.1) (type dash)) (fill none) (layer "F.Fab"))
+	(fp_text user "D" (at 36.5 -77.5 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(fp_text user "D" (at 36.5 -36.6 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(fp_text user "D" (at 36.5 4.3 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(fp_text user "D" (at 36.5 45.2 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+
+	(fp_line (start -20.5 -81.35) (end -20.5 -85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start 0 -81.35) (end 0 -85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start 20.5 -81.35) (end 20.5 -85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start 34.5 -81.35) (end 34.5 -85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start -21 81.35) (end -21 85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start 0 81.35) (end 0 85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+	(fp_line (start 20.5 81.35) (end 20.5 85.55) (stroke (width 0.1) (type dash)) (layer "F.Fab"))
+
+	(fp_text user "-"
+		(at -31 -88.05 0)
+		(layer "F.SilkS")
+		(effects (font (size 3 3) (thickness 0.4)))
+	)
+	(fp_text user "+"
+		(at -31 88.05 0)
+		(layer "F.SilkS")
+		(effects (font (size 3 3) (thickness 0.4)))
+	)
+
+	(fp_rect
+		(start -40.5 -91.05)
+		(end 42.5 91.05)
+		(stroke (width 0.05) (type solid))
+		(fill none)
+		(layer "F.CrtYd")
+	)
+
+	(pad "2" smd rect
+		(at 7 -88.05)
+		(size 70 5)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "1" smd rect
+		(at 7 88.05)
+		(size 70 5)
+		(layers "F.Cu" "F.Mask")
+	)
+
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(hatch edge 0.5)
+		(connect_pads (clearance 0))
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts (xy -40 81.35) (xy -40 -68.35) (xy -27 -81.35) (xy 27 -81.35) (xy 40 -68.35) (xy 40 81.35))
+		)
+	)
+)

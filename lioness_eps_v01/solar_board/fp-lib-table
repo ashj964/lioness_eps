@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LightFoundry_CIC_8040_String4") (type "KiCad") (uri "${KIPRJMOD}/Libraries/LightFoundry_CIC_8040_String4/LightFoundry_CIC_8040_String4.pretty") (options "") (descr ""))
+	(lib (name "TCA9511A") (type "KiCad") (uri "${KIPRJMOD}/Libraries/TCA9511A/TCA9511A.pretty") (options "") (descr ""))
+	(lib (name "VEML7700-TT") (type "KiCad") (uri "${KIPRJMOD}/Libraries/VEML7700-TT/VEML7700-TT.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "VEML7700-TT") (type "KiCad") (uri "${KIPRJMOD}/Libraries/VEML7700-TT/VEML7700-TT.kicad_sym") (options "") (descr ""))
+	(lib (name "TCA9511A") (type "KiCad") (uri "${KIPRJMOD}/Libraries/TCA9511A/TCA9511A.kicad_sym") (options "") (descr ""))
+)
